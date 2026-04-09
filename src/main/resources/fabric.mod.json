@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "serveraudio",
+  "version": "${version}",
+  "name": "ServerAudio",
+  "description": "A mod that allow you to play audio on vanillin minecraft",
+  "authors": [],
+  "contact": {},
+  "license": "Apache-2.0",
+  "icon": "assets/serveraudio/icon.png",
+  "environment": "server",
+  "entrypoints": {
+    "main": [
+      "com.perry.serveraudio.ServerAudio"
+    ]
+  },
+  "mixins": [
+    "serveraudio.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}
